@@ -5,9 +5,9 @@
 * **Professor:** Edkallenn (Ed)
 * **Tema:** 1 — Generics em Java (reuso de código, *type safety*, *wildcards* e aplicação em estruturas de dados)
 * **Integrantes:**
-* **Dasayev Gomes Nunes - 43762751**
-* **Júlio Thomas Araújo Gonçalves - 44511795**
-* **Moisés fênix melo do nascimento - 42711266**
+* Dasayev Gomes Nunes - 43762751
+* Júlio Thomas Araújo Gonçalves - 44511795
+* Moisés fênix melo do nascimento - 42711266
 * **Link do Vídeo:** \[Cole aqui o link do YouTube, TikTok ou Kwai após publicar]
 
 \---
